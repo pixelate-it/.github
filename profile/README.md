@@ -1,5 +1,5 @@
 <p align="center">
-    <img title="Logo and name / Логотип и название" src="https://raw.githubusercontent.com/pixelate-it/.github/master/profile/assets/pixelateit-title.gif" alt="PixelateIt Logo">
+    <img title="Logo and name / Логотип и название" src="https://raw.githubusercontent.com/pixelate-it/.github/master/profile/assets/pixelateit-title-fixed.gif" alt="PixelateIt Logo">
 </p>
 
 <h1 align="center">Welcome / Добро пожаловать</h1>
@@ -18,8 +18,7 @@
 </a>
     
 <a href="https://pixelbattle.fun">Play</a> •
-<a href="https://help.pixelbattle.fun/">Help</a> •
-<a href="https://help.pixelbattle.fun/schedule">Schedule</a>
+<a href="https://help.pixelbattle.fun/">Help</a> 
 </h3>
 
 <details>
